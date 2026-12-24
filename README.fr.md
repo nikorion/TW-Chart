@@ -45,6 +45,8 @@ pnpm dev     # wiki de dev + rechargement à chaud ; l'URL (port libre aléatoir
 pnpm build   # dist/TW-Chart-Plugin.json + docs/ (wiki de démo, publié par la CI)
 ```
 
+Le wiki de dev prend le thème Folio dans les sources locales de [TW-Themes](https://github.com/nikorion/TW-Themes). La démo ne le contient pas : elle charge le thème publié à son ouverture (`demo/online-theme.tid`), et s'ouvre avec Vanilla si elle n'y parvient pas.
+
 ## Licence
 
 MIT — voir `LICENSE`. Inclut Chart.js (MIT).
