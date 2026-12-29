@@ -34,7 +34,7 @@ type: application/json
 
 ! Content and Attributes
 
-|thead-dark w-100|k
+|thead-strong w-100|k
 |Attribute |Description |h
 |type |(default: `bar`)|
 |width |(default: `600px`)|
